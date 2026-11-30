@@ -31,26 +31,30 @@ footer {
 
 /* Header */
 header {
-    display: flex;
-    justify-content: space-between;
+    display: grid;
+    grid-template-columns: 150px 1fr;
     align-items: center;
     padding: 15px;
+    gap: 20px;
 }
 
 header img {
-    width: 120px;
+    width: 150px;
     height: auto;
 }
 
 header nav {
     display: flex;
-    gap: 15px;
+    justify-content: flex-end;
+    align-items: center;
+    gap: 25px;
 }
 
 header nav a {
     text-decoration: none;
     color: var(--primary-color);
     font-weight: bold;
+    padding: 10px;
 }
 
 /* Headings */
@@ -151,32 +155,6 @@ footer p {
 
 header nav a:hover {
     color: var(--secondary-color);
-}
-
-/* Header Layout */
-header {
-    display: grid;
-    grid-template-columns: 150px 1fr;
-    align-items: center;
-    padding: 15px;
-    gap: 20px;
-}
-
-header img {
-    width: 150px;
-    height: auto;
-}
-
-header nav {
-    display: flex;
-    justify-content: flex-end;
-    align-items: center;
-    gap: 25px;
-}
-
-header nav a {
-    text-decoration: none;
-    padding: 10px;
 }
 
 /* History Section */
