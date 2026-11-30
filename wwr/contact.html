@@ -35,10 +35,9 @@
             <p>Email: [info@whitewaterrafting.example]</p>
             <h3>Find Us</h3>
 
-            <iframe src="https://www.google.com/maps?q=Chicago,+Illinois&output=embed" width="100%" height="300" title="Map showing Chicago, Illinois" loading="lazy">
+            <iframe src="https://www.google.com/maps?q=Chicago,+Illinois&output=embed" width="600" height="300" title="Map showing Chicago, Illinois" loading="lazy">
             </iframe>
 
-        </section>
         </section>
         <section class="employee-profiles">
             <h2>Meet Our Team</h2>
@@ -69,20 +68,20 @@
                 <input type="email" id="email" name="email" required>
 
                 <fieldset>
-                    <legend>Purpose of Message:</legend>
+                    <legend>What is your purpose for contacting us?</legend>
 
                     <label>
-                        <input type="radio" name="purpose" value="general" required>
-                        General Inquiry
+                        <input type="radio" id="general" name="purpose" value="general">
+                        General Question
                     </label>
 
                     <label>
-                        <input type="radio" name="purpose" value="reservation">
+                        <input type="radio" id="reservation" name="purpose" value="reservation">
                         Reservation Question
                     </label>
 
                     <label>
-                        <input type="radio" name="purpose" value="suggestion">
+                        <input type="radio" id="suggestion" name="purpose" value="suggestion">
                         Website Suggestion
                     </label>
                 </fieldset>
@@ -91,7 +90,7 @@
                 <textarea id="message" name="message" rows="5" required></textarea>
 
                 <label>
-                    <input type="checkbox" name="newsletter">
+                    <input type="checkbox" id="newsletter" name="newsletter">
                     Please subscribe me to the monthly newsletter
                 </label>
 
