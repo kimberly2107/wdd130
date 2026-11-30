@@ -234,3 +234,124 @@ header nav a {
     font-weight: bold;
     padding: 10px;
 }
+
+/* Contact Us Page */
+
+/* Employee Profiles */
+.employee-profiles {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    padding: 20px;
+    text-align: center;
+}
+
+.employee-profiles h2 {
+    grid-column: 1 / -1;
+    text-align: center;
+}
+
+.employee-profiles figure {
+    margin: 0;
+}
+
+.employee-profiles img {
+    width: 100%;
+    max-width: 300px;
+    height: 300px;
+    object-fit: contain;
+    border-radius: 10px;
+}
+
+.employee-profiles figcaption {
+    font-weight: bold;
+    padding: 10px;
+}
+
+/* Google Map */
+iframe {
+    width: 100%;
+    max-width: 600px;
+    height: 350px;
+    border: none;
+    display: block;
+    margin: 20px auto;
+}
+
+/* Contact Form */
+.contact-form {
+    max-width: 600px;
+    margin: 30px auto;
+    padding: 25px;
+    background-color: #eeeeee;
+    border-radius: 10px;
+}
+
+.contact-form h2 {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.contact-form form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.contact-form label {
+    font-weight: bold;
+}
+
+.contact-form input[type="text"],
+.contact-form input[type="email"],
+.contact-form textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #777777;
+    border-radius: 5px;
+    box-sizing: border-box;
+}
+
+.contact-form fieldset {
+    border: 1px solid #777777;
+    padding: 15px;
+}
+
+.contact-form fieldset label {
+    display: block;
+    margin: 8px 0;
+}
+
+.contact-form button {
+    background-color: #263d59;
+    color: white;
+    padding: 12px;
+    border: none;
+    border-radius: 5px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.contact-form button:hover {
+    background-color: #155b75;
+}
+
+/* Responsive Contact Page */
+@media screen and (max-width: 600px) {
+    .employee-profiles {
+        grid-template-columns: 1fr;
+    }
+
+    .employee-profiles img {
+        max-width: 100%;
+    }
+
+    .contact-form {
+        margin: 20px 10px;
+        padding: 15px;
+    }
+
+    iframe {
+        width: 100%;
+    }
+}
